@@ -1,6 +1,6 @@
 {
   "name": "Pine Haven Zigbee2MQTT - AMBIENCE",
-  "version": "2.13.0-1",
+  "version": "2.14.4-1",
   "slug": "zigbee2mqtt_ambience",
   "description": "Pine Haven AMBIENCE Zigbee2MQTT instance using the official stable Zigbee2MQTT image",
   "breaking_versions": [
